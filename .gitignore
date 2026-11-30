@@ -7,3 +7,5 @@ brouillons/
 .env
 
 notes.txt
+*.log
+!garder.log
